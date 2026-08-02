@@ -1,70 +1,70 @@
 <div align="center">
-  <h1>سلام، من شمس الرحمن 👋</h1>
-  <p>توسعه‌دهنده وب | علاقه‌مند به تجربه کاربری و پروژه‌های متن‌باز</p>
+  <h1>Hi, I'm Shamsurahman 👋</h1>
+  <p>Django Developer | Web Developer | Open-source enthusiast</p>
 </div>
 
 ---
 
-## خلاصه
+## Summary
 
-من شمس الرحمن، توسعه‌دهنده وب با تجربه در ساخت اپلیکیشن‌های تحت وب و فروشگاه‌های آنلاین. در طراحی و پیاده‌سازی رابط کاربری کاربرپسند، توسعه بک‌اند و ادغام سرویس‌ها تجربه دارم. همیشه دنبال یادگیری تکنولوژی‌های جدید و مشارکت در پروژه‌های متن‌باز هستم.
+I am Shamsurahman, a web developer specializing in Python and Django. I build scalable web applications, RESTful APIs, and admin dashboards. I enjoy improving user experience, writing clean maintainable code, and contributing to open-source projects.
 
-## مهارت‌ها
+## Skills
 
-- زبان‌ها: JavaScript (ES6+), TypeScript, Python, PHP
-- فریم‌ورک‌ها / کتابخانه‌ها: React, Next.js, Express, Laravel
-- پایگاه‌داده: MySQL, PostgreSQL, MongoDB
-- ابزارها و سرویس‌ها: Git, Docker, CI/CD (GitHub Actions), REST APIs
-- مفاهیم: طراحی واکنش‌گرا، بهینه‌سازی عملکرد، مدیریت حالت، تست واحد
+- Languages: Python, JavaScript (ES6+), TypeScript
+- Web Frameworks: Django, Django REST Framework, React, Next.js
+- Databases: PostgreSQL, MySQL, SQLite
+- Background jobs & async: Celery, Redis
+- DevOps & Tools: Git, Docker, GitHub Actions (CI/CD), Nginx
+- Testing & Quality: pytest, Django testing tools, linting, type hints (mypy)
+- Concepts: REST API design, authentication & authorization, performance optimization, security best practices
 
-## تجربهٔ کاری (نمونه)
+## Experience (example)
 
-- توسعه‌دهندهٔ وب — پروژه فروشگاه آنلاین (فریلنس)
-  - بازه: 2023 — اکنون
-  - مسئولیت‌ها: طراحی و پیاده‌سازی رابط کاربری، توسعهٔ بک‌اند، اتصال درگاه پرداخت، استقرار روی سرور
-  - نتایج: افزایش نرخ تبدیل و بهبود تجربه خرید کاربر
+- Django Developer — E-commerce Platform (Freelance)
+  - Period: 2023 — Present
+  - Responsibilities: Developed product catalog and shopping cart, implemented checkout and payment integration, optimized queries and caching, deployed and monitored the application.
+  - Impact: Improved page load times and reduced API latency; delivered a secure checkout flow.
 
-- توسعهٔ Full-stack — پروژه آموزشی
-  - بازه: 2022 — 2023
-  - مسئولیت‌ها: پیاده‌سازی سیستم احراز هویت، پنل ادمین، APIهای مقیاس‌پذیر
+- Full-stack Developer — Educational Platform
+  - Period: 2022 — 2023
+  - Responsibilities: Built user authentication, role-based access control, admin dashboard, and REST APIs using Django and Django REST Framework.
 
-(در صورت تمایل جزئیات دقیق‌تر تجربه‌ها (نام شرکت/لینک‌ها) را اضافه می‌کنم.)
+(If you want, I can add company names, links, and more details.)
 
-## پروژه‌های منتخب
+## Selected Projects
 
-- فروشگاه وب (Shop App) — پیاده‌سازی کامل فروشگاه با پنل ادمین، سبد خرید و پرداخت
-- نمونه‌کار شخصی — صفحهٔ نمونه‌کار با پروژه‌ها، رزومه و تماس
+- Shop App (Django) — Full e-commerce implementation with user accounts, orders, admin panel, and payment gateway integration. (Link: add your repo or demo)
+- Portfolio Site (Next.js + Django API) — Personal portfolio and blog, with a Django backend powering content APIs.
 
-لینک پروژه‌ها و توضیحات بیشتر را می‌توانم در این بخش اضافه کنم (لینک GitHub یا دمو).
+I can add direct links, screenshots, and short technical notes for each project.
 
-## تحصیلات
+## Education
 
-- کارشناسی رشتهٔ مهندسی (نمونه) — دانشگاه مثال
+- B.Sc. in Engineering (example) — Example University
 
-## زبان‌ها
+## Languages
 
-- فارسی: زبان مادری
-- انگلیسی: خوب (خواندن مستندات و مکالمه فنی)
+- English: Professional
+- Persian (Farsi): Native
 
-## دسترسی و همکاری
+## Open to
 
-- در دسترس برای: همکاری پروژه‌ای، فریلنس، فرصت‌های کاری تمام‌وقت
-- ترجیح می‌دهم روی پروژه‌های وب، تجربه کاربری و خدمات مقیاس‌پذیر کار کنم.
+- Roles: Full-time, Contract, Freelance
+- Areas: Django web apps, APIs, performance tuning, mentoring, open-source contributions
 
-## ارتباط
+## Contact
 
-لطفاً جای‌گزین‌های زیر را با اطلاعات خودت پر کن:
+Please replace the placeholders with your real contact info:
 
-- ایمیل: your.email@example.com
-- لینکدین: https://www.linkedin.com/in/yourprofile
-- سایت/پرتفولیو: https://yourwebsite.example
-- توییتر: https://twitter.com/yourhandle
+- Email: your.email@example.com
+- LinkedIn: https://www.linkedin.com/in/yourprofile
+- Website/Portfolio: https://yourwebsite.example
+- GitHub: https://github.com/Shamssha
 
 ---
 
-اگر دوست داری، می‌تونم این README را طوری تنظیم کنم که:
-- عنوان دقیق وسط‌چین باشد (شامل آیکون یا تصویر پروفایل)
-- پروژه‌ها را با لینک و توضیحات کامل اضافه کنم
-- تجربه‌‌ها را به شکل جدول یا timeline نمایش دهم
-
-به من بگو که آیا می‌خواهی من این نسخه را مستقیماً روی ریپو commit کنم یا قبل از commit تغییراتی بدهم.
+Would you like me to:
+- Add project links and short READMEs for each project?
+- Add badges (PyPI, GitHub Actions, Docker) and a profile image?
+- Create a bilingual README (English + Persian)?
